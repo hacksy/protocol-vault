@@ -1,29 +1,723 @@
-```yaml
-id: breath-of-fire-items
-name: Items
-type: uint8
-description: Breath of Fire item identifiers.
+id: equipment
+name: Breath of Fire Equipment
+type: uint16
+description: Equipment identifiers and in-game display names.
 
 values:
-  - id: none
-    value: 0
+  - id: 0x0000
+    slug: none
     name: None
-
-  - id: herb
-    value: 8
-    name: Herb
-
-  - id: cure
-    value: 9
-    name: Cure
-
-  - id: antidote
-    value: 10
-    name: Antdt
-
-  - id: acorn
-    value: 11
-    name: Acorn
-
-  # Continue with the remaining entries using the same structure.
-```
+  - id: 0x1100
+    slug: dirk
+    name: Dirk
+  - id: 0x1101
+    slug: bronzsd
+    name: BronzSD
+  - id: 0x1102
+    slug: sabre
+    name: Sabre
+  - id: 0x1103
+    slug: scythe
+    name: Scythe
+  - id: 0x1104
+    slug: longsd
+    name: LongSD
+  - id: 0x1105
+    slug: dragonsd
+    name: DragonSD
+  - id: 0x1106
+    slug: powersd
+    name: PowerSD
+  - id: 0x1107
+    slug: wingsd
+    name: WingSD
+  - id: 0x1108
+    slug: emporsd
+    name: EmporSD
+  - id: 0x1109
+    slug: brokensd
+    name: BrokenSD
+  - id: 0x110a
+    slug: dummy-110a
+    name: Dummy
+  - id: 0x110b
+    slug: flamesd
+    name: FlameSD
+  - id: 0x110c
+    slug: sickle
+    name: Sickle
+  - id: 0x110d
+    slug: broadsd
+    name: BroadSD
+  - id: 0x110e
+    slug: mystsd
+    name: MystSD
+  - id: 0x110f
+    slug: s-arms
+    name: S.Arms
+  - id: 0x1110
+    slug: shortrp
+    name: ShortRP
+  - id: 0x1111
+    slug: rapier
+    name: Rapier
+  - id: 0x1112
+    slug: ironrp
+    name: IronRP
+  - id: 0x1113
+    slug: poisonrp
+    name: PoisonRP
+  - id: 0x1114
+    slug: lightrp
+    name: LightRP
+  - id: 0x1115
+    slug: dummy-1115
+    name: Dummy
+  - id: 0x1116
+    slug: flamerp
+    name: FlameRP
+  - id: 0x1117
+    slug: wingrp
+    name: WingRP
+  - id: 0x1118
+    slug: bronzrp
+    name: BronzRP
+  - id: 0x1119
+    slug: evilrp
+    name: EvilRP
+  - id: 0x111a
+    slug: thundrrp
+    name: ThundrRP
+  - id: 0x111b
+    slug: dummy-111b
+    name: Dummy
+  - id: 0x111c
+    slug: loyalrp
+    name: LoyalRP
+  - id: 0x111d
+    slug: powerrp
+    name: PowerRP
+  - id: 0x111e
+    slug: ironhr
+    name: IronHR
+  - id: 0x111f
+    slug: spinehr
+    name: SpineHR
+  - id: 0x1120
+    slug: club
+    name: Club
+  - id: 0x1121
+    slug: gianthr
+    name: GiantHR
+  - id: 0x1122
+    slug: flamehr
+    name: FlameHR
+  - id: 0x1123
+    slug: dummy-1123
+    name: Dummy
+  - id: 0x1124
+    slug: ragehr
+    name: RageHR
+  - id: 0x1125
+    slug: dummy-1125
+    name: Dummy
+  - id: 0x1126
+    slug: mallet
+    name: Mallet
+  - id: 0x1127
+    slug: starhr
+    name: StarHR
+  - id: 0x1128
+    slug: stick
+    name: Stick
+  - id: 0x1129
+    slug: cane
+    name: Cane
+  - id: 0x112a
+    slug: bonecn
+    name: BoneCN
+  - id: 0x112b
+    slug: evilcn
+    name: EvilCN
+  - id: 0x112c
+    slug: dummy-112c
+    name: Dummy
+  - id: 0x112d
+    slug: icycn
+    name: IcyCN
+  - id: 0x112e
+    slug: dummy-112e
+    name: Dummy
+  - id: 0x112f
+    slug: glowcn
+    name: GlowCN
+  - id: 0x1130
+    slug: dummy-1130
+    name: Dummy
+  - id: 0x1131
+    slug: pole
+    name: Pole
+  - id: 0x1132
+    slug: pike
+    name: Pike
+  - id: 0x1133
+    slug: javelin
+    name: Javelin
+  - id: 0x1134
+    slug: oldsp
+    name: OldSP
+  - id: 0x1135
+    slug: herosp
+    name: HeroSP
+  - id: 0x1136
+    slug: trident
+    name: Trident
+  - id: 0x1137
+    slug: dummy-1137
+    name: Dummy
+  - id: 0x1138
+    slug: sleeper
+    name: Sleeper
+  - id: 0x1139
+    slug: dummy-1139
+    name: Dummy
+  - id: 0x113a
+    slug: digcw
+    name: DigCW
+  - id: 0x113b
+    slug: rustcw
+    name: RustCW
+  - id: 0x113c
+    slug: ironcw
+    name: IronCW
+  - id: 0x113d
+    slug: icycw
+    name: IcyCW
+  - id: 0x113e
+    slug: dummy-113e
+    name: Dummy
+  - id: 0x113f
+    slug: mystcw
+    name: MystCW
+  - id: 0x1140
+    slug: dummy-1140
+    name: Dummy
+  - id: 0x1141
+    slug: throwdr
+    name: ThrowDR
+  - id: 0x1142
+    slug: dagger
+    name: Dagger
+  - id: 0x1143
+    slug: dart
+    name: Dart
+  - id: 0x1144
+    slug: tri-dr
+    name: Tri-DR
+  - id: 0x1145
+    slug: powerdr
+    name: PowerDR
+  - id: 0x1146
+    slug: flamedr
+    name: FlameDR
+  - id: 0x1147
+    slug: silverdr
+    name: SilverDR
+  - id: 0x1148
+    slug: dummy-1148
+    name: Dummy
+  - id: 0x1149
+    slug: dummy-1149
+    name: Dummy
+  - id: 0x114a
+    slug: icydr
+    name: IcyDR
+  - id: 0x114b
+    slug: dummy-114b
+    name: Dummy
+  - id: 0x114c
+    slug: darkdr
+    name: DarkDR
+  - id: 0x114d
+    slug: dummy-114d
+    name: Dummy
+  - id: 0x114e
+    slug: bronzbw
+    name: BronzBW
+  - id: 0x114f
+    slug: shortbw
+    name: ShortBW
+  - id: 0x1150
+    slug: longbw
+    name: LongBW
+  - id: 0x1151
+    slug: steelbw
+    name: SteelBW
+  - id: 0x1152
+    slug: poisonbw
+    name: PoisonBW
+  - id: 0x1153
+    slug: sharpbw
+    name: SharpBW
+  - id: 0x1154
+    slug: moonbw
+    name: MoonBW
+  - id: 0x1155
+    slug: jadebw
+    name: JadeBW
+  - id: 0x1156
+    slug: tri-bw
+    name: Tri-BW
+  - id: 0x1157
+    slug: dummy-1157
+    name: Dummy
+  - id: 0x1158
+    slug: dummy-1158
+    name: Dummy
+  - id: 0x1159
+    slug: dummy-1159
+    name: Dummy
+  - id: 0x115a
+    slug: dwarfbw
+    name: DwarfBW
+  - id: 0x115b
+    slug: herobw
+    name: HeroBW
+  - id: 0x115c
+    slug: dummy-115c
+    name: Dummy
+  - id: 0x115d
+    slug: b-rang
+    name: B.Rang
+  - id: 0x115e
+    slug: foil
+    name: Foil
+  - id: 0x115f
+    slug: tri-rang
+    name: Tri-Rang
+  - id: 0x2100
+    slug: robe
+    name: Robe
+  - id: 0x2101
+    slug: suedecp
+    name: SuedeCP
+  - id: 0x2102
+    slug: dress
+    name: Dress
+  - id: 0x2103
+    slug: metalar
+    name: MetalAR
+  - id: 0x2104
+    slug: silkgn
+    name: SilkGN
+  - id: 0x2105
+    slug: cloth
+    name: Cloth
+  - id: 0x2106
+    slug: lightcl
+    name: LightCL
+  - id: 0x2107
+    slug: gown
+    name: Gown
+  - id: 0x2108
+    slug: armpad
+    name: ArmPad
+  - id: 0x2109
+    slug: wolfskin
+    name: WolfSkin
+  - id: 0x210a
+    slug: rangervt
+    name: RangerVT
+  - id: 0x210b
+    slug: bronzar
+    name: BronzAR
+  - id: 0x210c
+    slug: platear
+    name: PlateAR
+  - id: 0x210d
+    slug: dummy-210d
+    name: Dummy
+  - id: 0x210e
+    slug: flamear
+    name: FlameAR
+  - id: 0x210f
+    slug: prisncl
+    name: PrisnCL
+  - id: 0x2110
+    slug: s-armor
+    name: S.Armor
+  - id: 0x2111
+    slug: icyar
+    name: IcyAR
+  - id: 0x2112
+    slug: worldml
+    name: WorldML
+  - id: 0x2113
+    slug: dummy-2113
+    name: Dummy
+  - id: 0x2114
+    slug: spinecl
+    name: SpineCL
+  - id: 0x2115
+    slug: thiefcl
+    name: ThiefCL
+  - id: 0x2116
+    slug: evilrb
+    name: EvilRB
+  - id: 0x2117
+    slug: suedegn
+    name: SuedeGN
+  - id: 0x2118
+    slug: suedear
+    name: SuedeAR
+  - id: 0x2119
+    slug: chainml
+    name: ChainML
+  - id: 0x211a
+    slug: ironml
+    name: IronML
+  - id: 0x211b
+    slug: woolrb
+    name: WoolRB
+  - id: 0x211c
+    slug: suederb
+    name: SuedeRB
+  - id: 0x211d
+    slug: lifear
+    name: LifeAR
+  - id: 0x211e
+    slug: powerar
+    name: PowerAR
+  - id: 0x211f
+    slug: quartzar
+    name: QuartzAR
+  - id: 0x2120
+    slug: anglear
+    name: AngleAR
+  - id: 0x2121
+    slug: dummy-2121
+    name: Dummy
+  - id: 0x2122
+    slug: guruct
+    name: GuruCT
+  - id: 0x2123
+    slug: dummy-2123
+    name: Dummy
+  - id: 0x2124
+    slug: dummy-2124
+    name: Dummy
+  - id: 0x2125
+    slug: worldar
+    name: WorldAR
+  - id: 0x2126
+    slug: sageml
+    name: SageML
+  - id: 0x2127
+    slug: dummy-2127
+    name: Dummy
+  - id: 0x2128
+    slug: mystrb
+    name: MystRB
+  - id: 0x2129
+    slug: earthrb
+    name: EarthRB
+  - id: 0x212a
+    slug: dummy-212a
+    name: Dummy
+  - id: 0x212b
+    slug: agilear
+    name: AgileAR
+  - id: 0x212c
+    slug: dummy-212c
+    name: Dummy
+  - id: 0x212d
+    slug: huntcl
+    name: HuntCL
+  - id: 0x212e
+    slug: clearcl
+    name: ClearCL
+  - id: 0x212f
+    slug: dummy-212f
+    name: Dummy
+  - id: 0x2130
+    slug: woodsh
+    name: WoodSH
+  - id: 0x2131
+    slug: gauntlet
+    name: Gauntlet
+  - id: 0x2132
+    slug: suedesh
+    name: SuedeSH
+  - id: 0x2133
+    slug: guardsh
+    name: GuardSH
+  - id: 0x2134
+    slug: bracelet
+    name: Bracelet
+  - id: 0x2135
+    slug: ironsh
+    name: IronSH
+  - id: 0x2136
+    slug: bronzsh
+    name: BronzSH
+  - id: 0x2137
+    slug: metalsh
+    name: MetalSH
+  - id: 0x2138
+    slug: flamesh
+    name: FlameSH
+  - id: 0x2139
+    slug: dummy-2139
+    name: Dummy
+  - id: 0x213a
+    slug: s-shld
+    name: S.Shld
+  - id: 0x213b
+    slug: ironsl
+    name: IronSL
+  - id: 0x213c
+    slug: metalsl
+    name: MetalSL
+  - id: 0x213d
+    slug: dummy-213d
+    name: Dummy
+  - id: 0x213e
+    slug: wrist
+    name: Wrist
+  - id: 0x213f
+    slug: icysh
+    name: IcySH
+  - id: 0x2140
+    slug: prosh
+    name: ProSH
+  - id: 0x2141
+    slug: lovebr
+    name: LoveBR
+  - id: 0x2142
+    slug: windbr
+    name: WindBR
+  - id: 0x2143
+    slug: rubyrg
+    name: RubyRG
+  - id: 0x2144
+    slug: dummy-2144
+    name: Dummy
+  - id: 0x2145
+    slug: darkbr
+    name: DarkBR
+  - id: 0x2146
+    slug: dummy-2146
+    name: Dummy
+  - id: 0x2147
+    slug: mystsh
+    name: MystSH
+  - id: 0x2148
+    slug: glove
+    name: Glove
+  - id: 0x2149
+    slug: dummy-2149
+    name: Dummy
+  - id: 0x214a
+    slug: trapgrd
+    name: TrapGrd
+  - id: 0x214b
+    slug: lightsh
+    name: LightSH
+  - id: 0x214c
+    slug: magicrg
+    name: MagicRG
+  - id: 0x214d
+    slug: bandage
+    name: Bandage
+  - id: 0x214e
+    slug: dummy-214e
+    name: Dummy
+  - id: 0x214f
+    slug: silverbr
+    name: SilverBR
+  - id: 0x2150
+    slug: dummy-2150
+    name: Dummy
+  - id: 0x2151
+    slug: coldsh
+    name: ColdSH
+  - id: 0x2152
+    slug: huntgl
+    name: HuntGL
+  - id: 0x2153
+    slug: masksh
+    name: MaskSH
+  - id: 0x2154
+    slug: dragonsh
+    name: DragonSH
+  - id: 0x2155
+    slug: dummy-2155
+    name: Dummy
+  - id: 0x2156
+    slug: lavash
+    name: LavaSH
+  - id: 0x2157
+    slug: dummy-2157
+    name: Dummy
+  - id: 0x2158
+    slug: suedeht
+    name: SuedeHT
+  - id: 0x2159
+    slug: visor
+    name: Visor
+  - id: 0x215a
+    slug: hairband
+    name: HairBand
+  - id: 0x215b
+    slug: tiara
+    name: Tiara
+  - id: 0x215c
+    slug: chainht
+    name: ChainHT
+  - id: 0x215d
+    slug: g-tiara
+    name: G.Tiara
+  - id: 0x215e
+    slug: echoht
+    name: EchoHT
+  - id: 0x215f
+    slug: ironmask
+    name: IronMask
+  - id: 0x2160
+    slug: dummy-2160
+    name: Dummy
+  - id: 0x2161
+    slug: dummy-2161
+    name: Dummy
+  - id: 0x2162
+    slug: stoneht
+    name: StoneHT
+  - id: 0x2163
+    slug: goldht
+    name: GoldHT
+  - id: 0x2164
+    slug: facemask
+    name: FaceMask
+  - id: 0x2165
+    slug: agileht
+    name: AgileHT
+  - id: 0x2166
+    slug: niceht
+    name: NiceHT
+  - id: 0x2167
+    slug: mystsf
+    name: MystSF
+  - id: 0x2168
+    slug: divinght
+    name: DivingHT
+  - id: 0x2169
+    slug: gaiamask
+    name: GaiaMask
+  - id: 0x216a
+    slug: headgear
+    name: HeadGear
+  - id: 0x216b
+    slug: cursedht
+    name: CursedHT
+  - id: 0x216c
+    slug: shellht
+    name: ShellHT
+  - id: 0x216d
+    slug: strawht
+    name: StrawHT
+  - id: 0x216e
+    slug: ironht
+    name: IronHT
+  - id: 0x216f
+    slug: dummy-216f
+    name: Dummy
+  - id: 0x2170
+    slug: tideht
+    name: TideHT
+  - id: 0x2171
+    slug: skullht
+    name: SkullHT
+  - id: 0x2172
+    slug: powerht
+    name: PowerHT
+  - id: 0x2173
+    slug: domino
+    name: Domino
+  - id: 0x2174
+    slug: hornht
+    name: HornHT
+  - id: 0x2175
+    slug: bandana
+    name: Bandana
+  - id: 0x2176
+    slug: turban
+    name: Turban
+  - id: 0x2177
+    slug: dummy-2177
+    name: Dummy
+  - id: 0x2178
+    slug: loveht
+    name: LoveHT
+  - id: 0x2179
+    slug: dummy-2179
+    name: Dummy
+  - id: 0x217a
+    slug: dummy-217a
+    name: Dummy
+  - id: 0x217b
+    slug: dummy-217b
+    name: Dummy
+  - id: 0x217c
+    slug: bronzht
+    name: BronzHT
+  - id: 0x217d
+    slug: s-helm
+    name: S.Helm
+  - id: 0x217e
+    slug: sunht
+    name: SunHT
+  - id: 0x217f
+    slug: wolfht
+    name: WolfHT
+  - id: 0x2180
+    slug: icyht
+    name: IcyHT
+  - id: 0x2181
+    slug: dummy-2181
+    name: Dummy
+  - id: 0x2182
+    slug: dummy-2182
+    name: Dummy
+  - id: 0x2183
+    slug: dummy-2183
+    name: Dummy
+  - id: 0x2184
+    slug: starsh
+    name: StarSH
+  - id: 0x2185
+    slug: dummy-2185
+    name: Dummy
+  - id: 0x2186
+    slug: skullrg
+    name: SkullRG
+  - id: 0x2187
+    slug: skysh
+    name: SkySH
+  - id: 0x2188
+    slug: dummy-2188
+    name: Dummy
+  - id: 0x2189
+    slug: dummy-2189
+    name: Dummy
+  - id: 0x218a
+    slug: dragonht
+    name: DragonHT
+  - id: 0x218b
+    slug: dragonar
+    name: DragonAR
+  - id: 0x218c
+    slug: smartrg
+    name: SmartRG
+  - id: 0x218d
+    slug: dreamrg
+    name: DreamRG
