@@ -1,0 +1,21 @@
+format:
+  id: breath-of-fire-gba
+  name: Breath of Fire
+  platform: gba
+  category: game-save
+
+  metadata:
+    developer: Capcom
+    publisher: Capcom
+    region: US
+
+  files:
+      - id: save
+        extension: sav
+        byte_order: little
+        structure: structures/save.yaml
+
+  resources:
+    - maps/
+    - screenshots/
+    - diagrams/

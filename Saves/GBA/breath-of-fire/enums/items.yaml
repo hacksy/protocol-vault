@@ -1,0 +1,369 @@
+id: items
+name: Breath of Fire Items
+type: uint8
+description: Item identifiers and in-game display names.
+
+values:
+  - id: 0x00
+    slug: none
+    name: 'None'
+  - id: 0x08
+    slug: herb
+    name: 'Herb'
+  - id: 0x09
+    slug: cure
+    name: 'Cure'
+  - id: 0x0A
+    slug: antdt
+    name: 'Antdt'
+  - id: 0x0B
+    slug: acorn
+    name: 'Acorn'
+  - id: 0x0C
+    slug: m-drop
+    name: 'M.Drop'
+  - id: 0x0D
+    slug: t-drop
+    name: 'T.Drop'
+  - id: 0x0E
+    slug: charm
+    name: 'Charm'
+  - id: 0x0F
+    slug: life2
+    name: 'Life2'
+  - id: 0x10
+    slug: mrbl1
+    name: 'Mrbl1'
+  - id: 0x11
+    slug: mrbl2
+    name: 'Mrbl2'
+  - id: 0x12
+    slug: mrbl3
+    name: 'Mrbl3'
+  - id: 0x13
+    slug: whskrs
+    name: 'Whskrs'
+  - id: 0x14
+    slug: worm
+    name: 'Worm'
+  - id: 0x15
+    slug: worm2
+    name: 'Worm2'
+  - id: 0x16
+    slug: shrimp
+    name: 'Shrimp'
+  - id: 0x17
+    slug: urchin
+    name: 'Urchin'
+  - id: 0x18
+    slug: shell
+    name: 'Shell'
+  - id: 0x19
+    slug: apple
+    name: 'Apple'
+  - id: 0x1A
+    slug: protna
+    name: 'ProtnA'
+  - id: 0x1B
+    slug: antler
+    name: 'Antler'
+  - id: 0x1C
+    slug: wmeat
+    name: 'Wmeat'
+  - id: 0x1D
+    slug: life
+    name: 'Life'
+  - id: 0x1E
+    slug: nails
+    name: 'Nails'
+  - id: 0x1F
+    slug: meat
+    name: 'Meat'
+  - id: 0x20
+    slug: b-stn
+    name: 'B.Stn'
+  - id: 0x21
+    slug: f-stn
+    name: 'F.Stn'
+  - id: 0x22
+    slug: c-stn
+    name: 'C.Stn'
+  - id: 0x23
+    slug: smoke
+    name: 'Smoke'
+  - id: 0x24
+    slug: dkkiss
+    name: 'DkKiss'
+  - id: 0x25
+    slug: cure2
+    name: 'Cure2'
+  - id: 0x26
+    slug: protnb
+    name: 'ProtnB'
+  - id: 0x27
+    slug: sash
+    name: 'Sash'
+  - id: 0x28
+    slug: w-ptn
+    name: 'W.Ptn'
+  - id: 0x29
+    slug: s-ptn
+    name: 'S.Ptn'
+  - id: 0x2A
+    slug: hrglas
+    name: 'HrGlas'
+  - id: 0x2B
+    slug: expbug
+    name: 'ExpBug'
+  - id: 0x2C
+    slug: slab
+    name: 'Slab'
+  - id: 0x2D
+    slug: lifter
+    name: 'Lifter'
+  - id: 0x2E
+    slug: e-key
+    name: 'E.Key'
+  - id: 0x2F
+    slug: clmwtr
+    name: 'ClmWtr'
+  - id: 0x30
+    slug: coach
+    name: 'Coach'
+  - id: 0x31
+    slug: clog
+    name: 'Clog'
+  - id: 0x32
+    slug: a-ptn
+    name: 'A.Ptn'
+  - id: 0x33
+    slug: l-ptn
+    name: 'L.Ptn'
+  - id: 0x34
+    slug: v-ptn
+    name: 'V.Ptn'
+  - id: 0x35
+    slug: drsoul
+    name: 'DrSoul'
+  - id: 0x36
+    slug: drwarp
+    name: 'DrWarp'
+  - id: 0x37
+    slug: plcebo
+    name: 'PlceBo'
+  - id: 0x38
+    slug: remedy
+    name: 'Remedy'
+  - id: 0x39
+    slug: wtrjr
+    name: 'WtrJr'
+  - id: 0x3A
+    slug: saw
+    name: 'Saw'
+  - id: 0x3B
+    slug: tablet
+    name: 'Tablet'
+  - id: 0x3C
+    slug: ring
+    name: 'Ring'
+  - id: 0x3D
+    slug: wtrjr-62
+    name: 'WtrJr[62]'
+  - id: 0x3E
+    slug: kngkey
+    name: 'KngKey'
+  - id: 0x3F
+    slug: paper
+    name: 'Paper'
+  - id: 0x40
+    slug: oath
+    name: 'Oath'
+  - id: 0x41
+    slug: pouch
+    name: 'Pouch'
+  - id: 0x42
+    slug: gnpwdr
+    name: 'GnPwdr'
+  - id: 0x43
+    slug: ltkey
+    name: 'LtKey'
+  - id: 0x44
+    slug: dkkey
+    name: 'DkKey'
+  - id: 0x45
+    slug: mirror
+    name: 'Mirror'
+  - id: 0x46
+    slug: book
+    name: 'Book'
+  - id: 0x47
+    slug: srdine
+    name: 'Srdine'
+  - id: 0x48
+    slug: mackrl
+    name: 'Mackrl'
+  - id: 0x49
+    slug: sole
+    name: 'Sole'
+  - id: 0x4A
+    slug: trout
+    name: 'Trout'
+  - id: 0x4B
+    slug: c-fsh
+    name: 'C.Fsh'
+  - id: 0x4C
+    slug: snapr
+    name: 'Snapr'
+  - id: 0x4D
+    slug: tuna
+    name: 'Tuna'
+  - id: 0x4E
+    slug: puffer
+    name: 'Puffer'
+  - id: 0x4F
+    slug: rod1
+    name: 'Rod1'
+  - id: 0x50
+    slug: rod2
+    name: 'Rod2'
+  - id: 0x51
+    slug: rod3
+    name: 'Rod3'
+  - id: 0x52
+    slug: rod4
+    name: 'Rod4'
+  - id: 0x53
+    slug: rod5
+    name: 'Rod5'
+  - id: 0x54
+    slug: i-ore
+    name: 'I.Ore'
+  - id: 0x55
+    slug: key
+    name: 'Key'
+  - id: 0x56
+    slug: vitamn
+    name: 'Vitamn'
+  - id: 0x57
+    slug: statue
+    name: 'Statue'
+  - id: 0x58
+    slug: oldegg
+    name: 'OldEgg'
+  - id: 0x59
+    slug: goods
+    name: 'Goods'
+  - id: 0x5A
+    slug: egg
+    name: 'Egg'
+  - id: 0x5B
+    slug: sphere
+    name: 'Sphere'
+  - id: 0x5C
+    slug: gills
+    name: 'Gills'
+  - id: 0x5D
+    slug: g-bar
+    name: 'G.Bar'
+  - id: 0x5E
+    slug: icicle
+    name: 'Icicle'
+  - id: 0x5F
+    slug: fife
+    name: 'Fife'
+  - id: 0x60
+    slug: pass
+    name: 'Pass'
+  - id: 0x61
+    slug: b-part
+    name: 'B.Part'
+  - id: 0x62
+    slug: parts
+    name: 'Parts'
+  - id: 0x63
+    slug: d-hrt
+    name: 'D.Hrt'
+  - id: 0x64
+    slug: map
+    name: 'Map'
+  - id: 0x65
+    slug: list
+    name: 'List'
+  - id: 0x66
+    slug: wtzit
+    name: 'Wtzit'
+  - id: 0x67
+    slug: note1
+    name: 'Note1'
+  - id: 0x68
+    slug: note2
+    name: 'Note2'
+  - id: 0x69
+    slug: i-claw
+    name: 'I.Claw'
+  - id: 0x6A
+    slug: tmkey
+    name: 'TmKey'
+  - id: 0x6B
+    slug: b-rang
+    name: 'B.Rang'
+  - id: 0x6C
+    slug: skykey
+    name: 'SkyKey'
+  - id: 0x6D
+    slug: cowl
+    name: 'Cowl'
+  - id: 0x6E
+    slug: bolster
+    name: 'Bolster'
+  - id: 0x6F
+    slug: maestro
+    name: 'Maestro'
+  - id: 0x70
+    slug: g-fly
+    name: 'G.Fly'
+  - id: 0x71
+    slug: oil
+    name: 'Oil'
+  - id: 0x72
+    slug: m-cura
+    name: 'M.Cura'
+  - id: 0x73
+    slug: melon
+    name: 'Melon'
+  - id: 0x74
+    slug: fruit
+    name: 'Fruit'
+  - id: 0x75
+    slug: p-fish
+    name: 'P.Fish'
+  - id: 0x76
+    slug: root
+    name: 'Root'
+  - id: 0x77
+    slug: c-nut
+    name: 'C.Nut'
+  - id: 0x78
+    slug: w-ant
+    name: 'W.Ant'
+  - id: 0x79
+    slug: tonic
+    name: 'Tonic'
+  - id: 0x7A
+    slug: herb-02-02-x9
+    name: 'Herb[02][02]X9'
+  - id: 0x7B
+    slug: antd-02-02-x9
+    name: 'Antd[02][02]X9'
+  - id: 0x7C
+    slug: drop-02-02-x9
+    name: 'Drop[02][02]X9'
+  - id: 0x7D
+    slug: chrm-02-02-x9
+    name: 'Chrm[02][02]X9'
+  - id: 0x7E
+    slug: cure-02-02-x9
+    name: 'Cure[02][02]X9'
+  - id: 0x7F
+    slug: acrn-02-02-x9
+    name: 'Acrn[02][02]X9'

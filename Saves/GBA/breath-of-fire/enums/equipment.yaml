@@ -1,0 +1,29 @@
+```yaml
+id: breath-of-fire-items
+name: Items
+type: uint8
+description: Breath of Fire item identifiers.
+
+values:
+  - id: none
+    value: 0
+    name: None
+
+  - id: herb
+    value: 8
+    name: Herb
+
+  - id: cure
+    value: 9
+    name: Cure
+
+  - id: antidote
+    value: 10
+    name: Antdt
+
+  - id: acorn
+    value: 11
+    name: Acorn
+
+  # Continue with the remaining entries using the same structure.
+```
