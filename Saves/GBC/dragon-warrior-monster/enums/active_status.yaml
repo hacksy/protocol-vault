@@ -1,0 +1,12 @@
+id: active-status
+name: Dragon Warrior Monster Active Status
+type: uint8
+description: Monster active status.
+
+values:
+  - id: 0x00
+    name: Empty
+  - id: 0x01
+    name: Occupied
+  - id: 0x02
+    name: In Party / Active

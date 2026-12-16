@@ -1,0 +1,22 @@
+id: monster-stats
+name: Monster Stats
+description: Monster statistics stored in the save file.
+
+fields:
+  - id: active-status
+    name: Active Status
+    type: dragon-warrior-monster::enums:active-status
+
+  - id: nickname
+    name: Nickname
+    type: string
+    codec: dragon-warrior-monster::codecs:letters
+    length: 8
+
+  - id: species
+    name: Species
+    type: dragon-warrior-monster::enums:species
+
+  - id: order-plan
+    name: Order Plan
+    type: dragon-warrior-monster::enums:order-plan

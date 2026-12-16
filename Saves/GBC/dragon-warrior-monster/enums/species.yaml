@@ -1,0 +1,8 @@
+id: species
+name: Dragon Warrior monster species
+type: uint8
+description: Monster species 
+
+values:
+  - id: 0x00
+    
