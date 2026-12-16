@@ -1,0 +1,12 @@
+id: items
+name: Link's Awakening Items
+type: uint8
+description: Items in Link's Awakening.
+
+values:
+  - id: 0x00
+    name: Empty
+  - id: 0x01
+    name: Occupied
+  - id: 0x02
+    name: In Party / Active
