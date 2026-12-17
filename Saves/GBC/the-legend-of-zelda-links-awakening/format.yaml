@@ -1,6 +1,6 @@
 format:
   id: the-legend-of-zelda-links-awakening
-  name: The Legend of Zelda: Link's Awakening
+  name: "The Legend of Zelda: Link's Awakening"
   platform: gb
   category: game-save
 
@@ -15,7 +15,4 @@ format:
         byte_order: little
         structure: structures/save.yaml
 
-  resources:
-    - maps/
-    - screenshots/
-    - diagrams/
+ 
