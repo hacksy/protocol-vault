@@ -1,0 +1,6 @@
+id: wario-land-3-virtual-console-save-file
+name: Wario Land 3 Virtual Console Save File
+description: Save file for Wario Land 3 (3ds Virtual Console version).
+
+fields: 
+  - include: saves::gameboy-color::wario-land-3::structures:save
