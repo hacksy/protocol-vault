@@ -1,0 +1,17 @@
+id: snk-gals-fighters-save-file
+name: SNK Gals Fighters Save File
+description: Save file for SNK Gals Fighters
+
+fields:
+  - include: file_formats::containers::neo-geo-pocket-flash-memory::spec
+    replace:
+      payload:
+        - include: saves::neo-geo-pocket::structures::save-block
+          replace:
+            payload:
+              - id: records
+                name: Save Record
+                type: array
+                count:
+                  field: header-num-blocks
+                structure: saves::neo-geo-pocket-color::snk-gals-fighters::structures::record

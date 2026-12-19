@@ -6,31 +6,17 @@ fields:
   - id: header-padding
     name: Padding
     type: padding
-    file_offset: 0x0000
     size: 256
     filler: [0xFF]
 
-  - id: slot1
-    name: Slot 1
-    file_offset: 0x0100
-    type: legend-of-zelda-links-awakening::structures:slot
-    size: 901
-
-  - id: slot2
-    name: Slot 2
-    file_offset: 0x0485
-    type: legend-of-zelda-links-awakening::structures:slot
-    size: 901
-
-  - id: slot3
-    name: Slot 3
-    file_offset: 0x080A
-    type: legend-of-zelda-links-awakening::structures:slot
-    size: 901
+  - id: slots
+    name: Save Slots
+    type: array
+    count: 3
+    structure: legend-of-zelda-links-awakening::structures:slot
 
   - id: footer-padding
     name: Padding
     type: padding
-    file_offset: 0x0B8F
     size: 5233
     filler: [0xFF]

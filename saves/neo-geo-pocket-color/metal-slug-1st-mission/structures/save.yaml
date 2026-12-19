@@ -1,0 +1,15 @@
+id: metal-slug-1st-mission-save-file
+name: Metal Slug: 1st Mission Save File
+description: Save file for Metal Slug: 1st Mission
+
+fields:
+  - include: file_formats::containers::neo-geo-pocket-flash-memory::spec
+    replace:
+      payload:
+        - include: saves::neo-geo-pocket::structures::save-block
+          replace:
+            payload:
+              - id: record
+                name: Record Data
+                type: structure
+                structure: saves::neo-geo-pocket-color::metal-slug-1st-mission::structures::record
