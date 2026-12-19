@@ -1,0 +1,18 @@
+id: neo-geo-pocket-save-block
+name: Neo Geo Pocket Save Block
+description: Save block for Neo Geo Pocket
+
+fields:
+    - id: block-flash-address
+      name: Flash Address
+      type: uint16
+
+    - id: block-size
+      name: Size
+      type: uint16
+
+    - id: block-payload
+      name: Payload
+      type: group
+      children:
+        - placeholder: payload
