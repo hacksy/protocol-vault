@@ -1,18 +1,16 @@
-format:
-  id: the-legend-of-zelda-links-awakening
-  name: "The Legend of Zelda: Link's Awakening"
-  platform: gb
-  category: game-save
+id: the-legend-of-zelda-links-awakening
+name: "The Legend of Zelda: Link's Awakening"
+platform: gb
+category: game-save
 
-  metadata:
-    developer: Nintendo
-    publisher: Nintendo
-    region: US
+metadata:
+  developer: Nintendo
+  publisher: Nintendo
+  region: US
 
-  files:
-      - id: save
-        extension: sav
-        byte_order: little
-        structure: structures/save.yaml
+files:
+    - id: save
+      extension: sav
+      byte_order: little
+      structure: structures/save.yaml
 
- 
