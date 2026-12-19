@@ -1,0 +1,9 @@
+id: gameboy-rom
+name: Game Boy ROM
+category: rom
+
+files:
+  - id: rom
+    extension: gb
+    byte_order: little
+    structure: structures/rom.yaml
