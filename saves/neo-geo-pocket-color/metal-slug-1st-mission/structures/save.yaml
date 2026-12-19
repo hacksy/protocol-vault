@@ -3,7 +3,7 @@ name: Metal Slug: 1st Mission Save File
 description: Save file for Metal Slug: 1st Mission
 
 fields:
-  - include: file_formats::containers::neo-geo-pocket-flash-memory::spec
+  - include: file-formats::containers::neo-geo-pocket-flash-memory::spec
     replace:
       payload:
         - include: saves::neo-geo-pocket::structures::save-block
