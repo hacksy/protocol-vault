@@ -1,0 +1,18 @@
+id: icon-speed
+name: Icon Frame Speed
+type: uint2
+description: Duration code for an icon animation frame.
+
+values:
+  - id: 0
+    slug: unused
+    name: Unused / End
+  - id: 1
+    slug: fast
+    name: Fast (4 ticks)
+  - id: 2
+    slug: normal
+    name: Normal (8 ticks)
+  - id: 3
+    slug: slow
+    name: Slow (12 ticks)

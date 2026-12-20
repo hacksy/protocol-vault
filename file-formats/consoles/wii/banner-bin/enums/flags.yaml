@@ -1,0 +1,26 @@
+
+id: flags
+name: Wii Banner Flags
+type: bitmask
+base_type: uint32
+description: >-
+  Bitmask controlling copy protection and banner animation behavior.
+  Stored at offset 0x04 in WIBN banner.bin headers.
+  Values can be combined using bitwise OR, except zero,
+  which represents the default animation mode.
+
+values:
+  - id: 0x00000000
+    slug: loop-animation
+    name: Loop Animation
+    description: Default animation playback mode.
+
+  - id: 0x00000001
+    slug: no-copy
+    name: No Copy
+    description: Prevents copying the save data.
+
+  - id: 0x00000010
+    slug: bounce-animation
+    name: Bounce Animation
+    description: Enables bouncing animation playback.

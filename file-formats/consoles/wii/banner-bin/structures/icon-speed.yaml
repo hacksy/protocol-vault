@@ -1,0 +1,46 @@
+id: icon-speed
+name: Icon Animation Speed
+type: bitfield
+size: 2
+description: Eight packed 2-bit frame speeds.
+
+fields:
+  - id: frame-0
+    name: Frame 0
+    type: wii-banner-bin::enums:icon-speed
+    bits: 0..1
+
+  - id: frame-1
+    name: Frame 1
+    type: wii-banner-bin::enums:icon-speed
+    bits: 2..3
+
+  - id: frame-2
+    name: Frame 2
+    type: wii-banner-bin::enums:icon-speed
+    bits: 4..5
+
+  - id: frame-3
+    name: Frame 3
+    type: wii-banner-bin::enums:icon-speed
+    bits: 6..7
+
+  - id: frame-4
+    name: Frame 4
+    type: wii-banner-bin::enums:icon-speed
+    bits: 8..9
+
+  - id: frame-5
+    name: Frame 5
+    type: wii-banner-bin::enums:icon-speed
+    bits: 10..11
+
+  - id: frame-6
+    name: Frame 6
+    type: wii-banner-bin::enums:icon-speed
+    bits: 12..13
+
+  - id: frame-7
+    name: Frame 7
+    type: wii-banner-bin::enums:icon-speed
+    bits: 14..15

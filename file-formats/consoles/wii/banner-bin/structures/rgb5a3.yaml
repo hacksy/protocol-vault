@@ -1,0 +1,58 @@
+id: rgb5a3
+name: RGB5A3 Pixel (Wii / GameCube GX)
+description: >-
+  16-bit big-endian color pixel format used by Wii and GameCube GX textures,
+  stored in 4x4 pixel tiles (32 bytes per tile). Bit 15 selects between opaque
+  RGB555 (mode = 1) and translucent ARGB3444 (mode = 0).
+
+fields:
+  - id: raw
+    name: Raw Pixel Value
+    type: uint16
+    description: Big-endian 16-bit pixel word.
+
+  - id: mode
+    name: Alpha Mode Flag
+    type: bit
+    size: 1
+    description: Bit 15 (0x8000). 1 = opaque RGB555, 0 = translucent ARGB3444.
+
+  - id: rgb555
+    name: Opaque Layout (mode = 1)
+    type: group
+    description: Used when bit 15 is 1 (alpha is implicitly 255).
+    children:
+      - id: r5
+        name: Red (5-bit)
+        type: uint5
+        description: Bits 14..10 (0..31; expand to 8-bit with (r << 3) | (r >> 2)).
+      - id: g5
+        name: Green (5-bit)
+        type: uint5
+        description: Bits 9..5 (0..31; expand to 8-bit with (g << 3) | (g >> 2)).
+      - id: b5
+        name: Blue (5-bit)
+        type: uint5
+        description: Bits 4..0 (0..31; expand to 8-bit with (b << 3) | (b >> 2)).
+
+  - id: argb3444
+    name: Translucent Layout (mode = 0)
+    type: group
+    description: Used when bit 15 is 0.
+    children:
+      - id: a3
+        name: Alpha (3-bit)
+        type: uint3
+        description: Bits 14..12 (0..7; expand to 8-bit with a * 0x24 or round(a * 255 / 7)).
+      - id: r4
+        name: Red (4-bit)
+        type: uint4
+        description: Bits 11..8 (0..15; expand to 8-bit with (r << 4) | r).
+      - id: g4
+        name: Green (4-bit)
+        type: uint4
+        description: Bits 7..4 (0..15; expand to 8-bit with (g << 4) | g).
+      - id: b4
+        name: Blue (4-bit)
+        type: uint4
+        description: Bits 3..0 (0..15; expand to 8-bit with (b << 4) | b).

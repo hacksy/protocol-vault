@@ -1,0 +1,79 @@
+
+id: wii-banner-bin
+name: Wii Save Banner
+description: >-
+  Wii save data banner file. Contains banner metadata, UTF-16BE
+  title and subtitle, a 192x64 RGB5A3 banner texture, and
+  1 to 8 animated 48x48 RGB5A3 icon frames.
+
+byte_order: big
+
+fields:
+  - id: magic
+    name: Magic
+    type: magic
+    size: 4
+    value: [0x57, 0x49, 0x42, 0x4E]
+    description: ASCII "WIBN" signature.
+
+  - id: flags
+    name: Banner Flags
+    type: bitmask
+    size: 4
+    structure: wii-banner-bin::structures:flags
+    description: Copy protection and animation playback settings.
+
+  - id: icon-speed
+    name: Icon Animation Speed
+    type: bitfield
+    size: 2
+    structure: wii-banner-bin::structures:icon-speed
+    description: Eight packed 2-bit animation speed values.
+
+  - id: reserved
+    name: Reserved
+    type: padding
+    size: 22
+    filler: [0x00]
+
+  - id: title
+    name: Title
+    type: string
+    codec: utf-16-be
+    length: 64
+    description: Null-padded UTF-16BE title.
+
+  - id: subtitle
+    name: Subtitle
+    type: string
+    codec: utf-16-be
+    length: 64
+    description: Null-padded UTF-16BE subtitle.
+
+  - id: banner-image
+    name: Banner Image
+    type: image
+    width: 192
+    height: 64
+    size: 24576
+    pixel_format: rgb5a3
+    layout: tiled
+    tile_size: [4, 4]
+
+  - id: icons
+    name: Icon Frames
+    type: array
+    count:
+      expression: "$(file_size - 0x60A0) / 0x1200"
+      min: 1
+      max: 8
+    children:
+      - id: icon-frame
+        name: Icon Frame
+        type: image
+        width: 48
+        height: 48
+        size: 4608
+        pixel_format: rgb5a3
+        layout: tiled
+        tile_size: [4, 4]

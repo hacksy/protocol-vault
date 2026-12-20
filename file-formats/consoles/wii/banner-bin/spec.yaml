@@ -1,0 +1,12 @@
+format:
+  id: wii-banner-bin
+  name: Wii Save Banner (WIBN)
+  platform: wii
+  category: console-file-format
+
+  files:
+    - id: banner
+      name: banner.bin
+      extension: bin
+      byte_order: big
+      structure: structures/banner.yaml
