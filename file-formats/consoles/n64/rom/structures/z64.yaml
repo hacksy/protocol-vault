@@ -1,0 +1,29 @@
+id: z64-rom
+name: N64 ROM (z64 Big-Endian)
+description: Native big-endian Nintendo 64 ROM image.
+
+fields:
+  - id: magic
+    name: PI Magic (Big-Endian)
+    type: magic
+    size: 4
+    value: [0x80, 0x37, 0x12, 0x40]
+    description: Native big-endian PI BSD domain config signature.
+
+  - id: header
+    name: ROM Header
+    type: structure
+    size: 60
+    structure: n64-rom::structures:header
+    description: Remainder of 64-byte header (0x04..0x3F).
+
+  - id: bootcode
+    name: CIC Bootcode
+    type: bytes
+    size: 4032
+    description: Bootloader / CIC code (0x40..0xFFF).
+
+  - id: rom-data
+    name: ROM Data
+    type: bytes
+    description: Game program and assets (0x1000..EOF).

@@ -1,0 +1,12 @@
+id: destination-code
+name: Destination Code
+type: uint8
+description: Region release code at 0x014A.
+
+values:
+  - id: 0x00
+    slug: japan
+    name: Japan (and possibly overseas)
+  - id: 0x01
+    slug: overseas
+    name: Overseas Only

@@ -1,0 +1,22 @@
+format:
+  id: n64-rom
+  name: Nintendo 64 ROM
+  platform: n64
+  category: rom
+
+  files:
+    - id: z64
+      name: Big-Endian (z64)
+      extension: z64
+      byte_order: big
+      structure: structures/z64.yaml
+    - id: v64
+      name: Byte-Swapped (v64)
+      extension: v64
+      byte_order: big
+      structure: structures/v64.yaml
+    - id: n64
+      name: Little-Endian (n64)
+      extension: n64
+      byte_order: little
+      structure: structures/n64.yaml

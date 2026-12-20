@@ -1,0 +1,54 @@
+id: ines-header
+name: iNES / NES 2.0 Header
+description: 16-byte NES ROM header.
+
+fields:
+  - id: magic
+    name: Magic
+    type: magic
+    size: 4
+    value: [0x4E, 0x45, 0x53, 0x1A]
+    description: ASCII "NES" followed by MS-DOS EOF.
+
+  - id: prg-rom-size
+    name: PRG ROM Size
+    type: uint8
+    description: PRG ROM size in 16 KiB units.
+
+  - id: chr-rom-size
+    name: CHR ROM Size
+    type: uint8
+    description: CHR ROM size in 8 KiB units (0 = CHR RAM).
+
+  - id: flags-6
+    name: Flags 6
+    type: bitfield
+    structure: nes-rom::structures:flags-6
+    description: Mirroring, battery, trainer, and mapper low nibble.
+
+  - id: flags-7
+    name: Flags 7
+    type: bitfield
+    structure: nes-rom::structures:flags-7
+    description: Console type, NES 2.0 marker, and mapper high nibble.
+
+  - id: flags-8
+    name: Flags 8 / Mapper MSB
+    type: uint8
+    description: PRG RAM size (iNES) or mapper MSB / submapper (NES 2.0).
+
+  - id: flags-9
+    name: Flags 9 / ROM Size MSB
+    type: uint8
+    description: TV system (iNES) or PRG/CHR ROM size MSB (NES 2.0).
+
+  - id: flags-10
+    name: Flags 10
+    type: uint8
+    description: TV system / PRG RAM (iNES) or PRG RAM/NVRAM shift counts (NES 2.0).
+
+  - id: padding
+    name: Reserved / NES 2.0 Extra
+    type: bytes
+    size: 5
+    description: Zero-padded in iNES; CHR RAM, timing, and misc metadata in NES 2.0.

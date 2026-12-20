@@ -1,0 +1,42 @@
+id: rom-size
+name: ROM Size
+type: uint8
+description: Cartridge ROM capacity code at 0x0148.
+
+values:
+  - id: 0x00
+    slug: 32kib
+    name: 32 KiB (2 banks)
+  - id: 0x01
+    slug: 64kib
+    name: 64 KiB (4 banks)
+  - id: 0x02
+    slug: 128kib
+    name: 128 KiB (8 banks)
+  - id: 0x03
+    slug: 256kib
+    name: 256 KiB (16 banks)
+  - id: 0x04
+    slug: 512kib
+    name: 512 KiB (32 banks)
+  - id: 0x05
+    slug: 1mib
+    name: 1 MiB (64 banks)
+  - id: 0x06
+    slug: 2mib
+    name: 2 MiB (128 banks)
+  - id: 0x07
+    slug: 4mib
+    name: 4 MiB (256 banks)
+  - id: 0x08
+    slug: 8mib
+    name: 8 MiB (512 banks)
+  - id: 0x52
+    slug: 1-1mib
+    name: 1.1 MiB (72 banks)
+  - id: 0x53
+    slug: 1-2mib
+    name: 1.2 MiB (80 banks)
+  - id: 0x54
+    slug: 1-5mib
+    name: 1.5 MiB (96 banks)

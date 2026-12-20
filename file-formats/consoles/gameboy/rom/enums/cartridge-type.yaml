@@ -1,0 +1,90 @@
+id: cartridge-type
+name: Cartridge Type
+type: uint8
+description: Hardware and MBC configuration byte at 0x0147.
+
+values:
+  - id: 0x00
+    slug: rom-only
+    name: ROM Only
+  - id: 0x01
+    slug: mbc1
+    name: MBC1
+  - id: 0x02
+    slug: mbc1-ram
+    name: MBC1 + RAM
+  - id: 0x03
+    slug: mbc1-ram-battery
+    name: MBC1 + RAM + Battery
+  - id: 0x05
+    slug: mbc2
+    name: MBC2
+  - id: 0x06
+    slug: mbc2-battery
+    name: MBC2 + Battery
+  - id: 0x08
+    slug: rom-ram
+    name: ROM + RAM
+  - id: 0x09
+    slug: rom-ram-battery
+    name: ROM + RAM + Battery
+  - id: 0x0B
+    slug: mmm01
+    name: MMM01
+  - id: 0x0C
+    slug: mmm01-ram
+    name: MMM01 + RAM
+  - id: 0x0D
+    slug: mmm01-ram-battery
+    name: MMM01 + RAM + Battery
+  - id: 0x0F
+    slug: mbc3-timer-battery
+    name: MBC3 + Timer + Battery
+  - id: 0x10
+    slug: mbc3-timer-ram-battery
+    name: MBC3 + Timer + RAM + Battery
+  - id: 0x11
+    slug: mbc3
+    name: MBC3
+  - id: 0x12
+    slug: mbc3-ram
+    name: MBC3 + RAM
+  - id: 0x13
+    slug: mbc3-ram-battery
+    name: MBC3 + RAM + Battery
+  - id: 0x19
+    slug: mbc5
+    name: MBC5
+  - id: 0x1A
+    slug: mbc5-ram
+    name: MBC5 + RAM
+  - id: 0x1B
+    slug: mbc5-ram-battery
+    name: MBC5 + RAM + Battery
+  - id: 0x1C
+    slug: mbc5-rumble
+    name: MBC5 + Rumble
+  - id: 0x1D
+    slug: mbc5-rumble-ram
+    name: MBC5 + Rumble + RAM
+  - id: 0x1E
+    slug: mbc5-rumble-ram-battery
+    name: MBC5 + Rumble + RAM + Battery
+  - id: 0x20
+    slug: mbc6
+    name: MBC6
+  - id: 0x22
+    slug: mbc7-sensor-rumble-ram-battery
+    name: MBC7 + Sensor + Rumble + RAM + Battery
+  - id: 0xFC
+    slug: pocket-camera
+    name: Pocket Camera
+  - id: 0xFD
+    slug: bandai-tama5
+    name: Bandai TAMA5
+  - id: 0xFE
+    slug: huc3
+    name: HuC3
+  - id: 0xFF
+    slug: huc1-ram-battery
+    name: HuC1 + RAM + Battery

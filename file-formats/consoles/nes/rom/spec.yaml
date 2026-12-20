@@ -1,0 +1,11 @@
+format:
+  id: nes-rom
+  name: NES ROM (iNES / NES 2.0)
+  platform: nes
+  category: rom
+
+  files:
+    - id: rom
+      extension: nes
+      byte_order: little
+      structure: structures/rom.yaml

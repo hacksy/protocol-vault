@@ -1,0 +1,21 @@
+id: ram-size
+name: RAM Size
+type: uint8
+description: External cartridge RAM capacity code at 0x0149.
+
+values:
+  - id: 0x00
+    slug: none
+    name: No RAM
+  - id: 0x02
+    slug: 8kib
+    name: 8 KiB (1 bank)
+  - id: 0x03
+    slug: 32kib
+    name: 32 KiB (4 banks)
+  - id: 0x04
+    slug: 128kib
+    name: 128 KiB (16 banks)
+  - id: 0x05
+    slug: 64kib
+    name: 64 KiB (8 banks)

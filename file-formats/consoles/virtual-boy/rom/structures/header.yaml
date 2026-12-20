@@ -1,0 +1,36 @@
+id: header
+name: Virtual Boy Cartridge Header
+description: 32-byte footer header located at EOF - 0x220 (0xFFFFFDE0).
+
+fields:
+  - id: title
+    name: Title
+    type: string
+    codec: shift-jis
+    length: 20
+    description: Null/space-padded game title.
+
+  - id: reserved
+    name: Reserved
+    type: padding
+    size: 5
+    filler: [0x00]
+
+  - id: maker-code
+    name: Maker Code
+    type: string
+    codec: ascii
+    length: 2
+    description: Two-character publisher code.
+
+  - id: game-code
+    name: Game Code
+    type: string
+    codec: ascii
+    length: 4
+    description: Four-character game identifier (e.g. VUEE).
+
+  - id: version
+    name: ROM Version
+    type: uint8
+    description: Game revision number.

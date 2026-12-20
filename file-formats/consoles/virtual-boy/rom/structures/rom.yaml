@@ -1,0 +1,22 @@
+id: virtual-boy-rom
+name: Virtual Boy ROM
+description: Virtual Boy cartridge ROM image (header at EOF - 0x220).
+
+fields:
+  - id: rom-data
+    name: ROM Data
+    type: bytes
+    description: Program code and asset data (0x000000..EOF - 0x220).
+
+  - id: header
+    name: Cartridge Header
+    type: structure
+    size: 32
+    structure: virtual-boy-rom::structures:header
+    description: 32-byte ROM footer header at EOF - 0x220.
+
+  - id: interrupt-vectors
+    name: Interrupt Vectors
+    type: bytes
+    size: 512
+    description: NEC V810 interrupt and reset vector table at EOF - 0x200.

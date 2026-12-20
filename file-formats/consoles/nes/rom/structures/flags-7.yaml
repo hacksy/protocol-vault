@@ -1,0 +1,24 @@
+id: flags-7
+name: iNES Flags 7
+type: bitfield
+size: 1
+description: Console type, header version, and high mapper nibble.
+
+fields:
+  - id: vs-unisystem
+    name: VS Unisystem
+    type: bit
+    bits: 0
+  - id: playchoice-10
+    name: PlayChoice-10
+    type: bit
+    bits: 1
+  - id: format-version
+    name: Format Version
+    type: uint2
+    bits: 2..3
+    description: 2 = NES 2.0 header format.
+  - id: mapper-high
+    name: Mapper High Nibble
+    type: uint4
+    bits: 4..7

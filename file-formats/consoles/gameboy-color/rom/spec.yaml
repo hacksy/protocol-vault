@@ -1,0 +1,11 @@
+format:
+  id: gameboy-color-rom
+  name: Game Boy Color ROM
+  platform: gbc
+  category: rom
+
+  files:
+    - id: rom
+      extension: gbc
+      byte_order: little
+      structure: structures/rom.yaml

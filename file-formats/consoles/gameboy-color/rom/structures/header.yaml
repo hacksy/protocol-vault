@@ -1,0 +1,94 @@
+id: header
+name: Game Boy Color Cartridge Header
+description: CGB cartridge metadata and checksums (0x0100..0x014F).
+
+fields:
+  - id: entry-point
+    name: Entry Point
+    type: bytes
+    size: 4
+    description: Initial jump instructions after boot ROM.
+
+  - id: nintendo-logo
+    name: Nintendo Logo
+    type: magic
+    size: 48
+    value: gameboy-rom::constants:nintendo-logo
+    description: Boot logo graphic verified by hardware.
+
+  - id: title
+    name: Title
+    type: string
+    codec: ascii
+    length: 11
+    description: Uppercase ASCII title (0x0134..0x013E).
+
+  - id: manufacturer-code
+    name: Manufacturer Code
+    type: string
+    codec: ascii
+    length: 4
+    description: Four-character game identifier (0x013F..0x0142).
+
+  - id: cgb-flag
+    name: CGB Flag
+    type: gameboy-rom::enums:cgb-flag
+    size: 1
+    description: Color compatibility mode (0x0143).
+
+  - id: new-licensee-code
+    name: New Licensee Code
+    type: string
+    codec: ascii
+    length: 2
+    description: Publisher code when old-licensee-code is 0x33.
+
+  - id: sgb-flag
+    name: SGB Flag
+    type: gameboy-rom::enums:sgb-flag
+    size: 1
+    description: Super Game Boy support.
+
+  - id: cartridge-type
+    name: Cartridge Type
+    type: gameboy-rom::enums:cartridge-type
+    size: 1
+    description: MBC and hardware features.
+
+  - id: rom-size
+    name: ROM Size
+    type: gameboy-rom::enums:rom-size
+    size: 1
+    description: Total ROM size and bank count.
+
+  - id: ram-size
+    name: RAM Size
+    type: gameboy-rom::enums:ram-size
+    size: 1
+    description: External cartridge RAM size.
+
+  - id: destination-code
+    name: Destination Code
+    type: gameboy-rom::enums:destination-code
+    size: 1
+    description: Target release region.
+
+  - id: old-licensee-code
+    name: Old Licensee Code
+    type: uint8
+    description: Legacy publisher code.
+
+  - id: mask-rom-version
+    name: Mask ROM Version
+    type: uint8
+    description: Game revision number.
+
+  - id: header-checksum
+    name: Header Checksum
+    type: uint8
+    description: Complement checksum over 0x0134..0x014C.
+
+  - id: global-checksum
+    name: Global Checksum
+    type: uint16
+    description: Big-endian 16-bit ROM checksum.

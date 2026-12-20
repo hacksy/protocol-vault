@@ -1,0 +1,29 @@
+id: n64-rom-le
+name: N64 ROM (n64 Little-Endian)
+description: 32-bit word-swapped little-endian Nintendo 64 ROM image.
+
+fields:
+  - id: magic
+    name: PI Magic (Little-Endian)
+    type: magic
+    size: 4
+    value: [0x40, 0x12, 0x37, 0x80]
+    description: Every 32-bit word is reversed relative to z64.
+
+  - id: header
+    name: ROM Header
+    type: structure
+    size: 60
+    structure: n64-rom::structures:header
+    description: 32-bit word-swapped header (0x04..0x3F).
+
+  - id: bootcode
+    name: CIC Bootcode
+    type: bytes
+    size: 4032
+    description: 32-bit word-swapped bootcode (0x40..0xFFF).
+
+  - id: rom-data
+    name: ROM Data
+    type: bytes
+    description: 32-bit word-swapped game data (0x1000..EOF).

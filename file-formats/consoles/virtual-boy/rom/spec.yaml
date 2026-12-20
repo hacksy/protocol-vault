@@ -1,0 +1,11 @@
+format:
+  id: virtual-boy-rom
+  name: Virtual Boy ROM
+  platform: vb
+  category: rom
+
+  files:
+    - id: rom
+      extension: vb
+      byte_order: little
+      structure: structures/rom.yaml

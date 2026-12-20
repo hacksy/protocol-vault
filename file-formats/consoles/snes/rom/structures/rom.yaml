@@ -1,0 +1,22 @@
+id: snes-rom
+name: Super Nintendo ROM
+description: SNES cartridge ROM (.sfc unheadered, .smc may include 512-byte copier header).
+
+fields:
+  - id: copier-header
+    name: Copier Header
+    type: bytes
+    size: 512
+    description: Optional 512-byte SMC/SWC header when file size mod 1024 == 512.
+
+  - id: rom-data
+    name: ROM Data
+    type: bytes
+    description: Cartridge banks containing internal header at 0x7FC0 (LoROM), 0xFFC0 (HiROM), or 0x40FFC0 (ExHiROM).
+
+  - id: header
+    name: Internal Header
+    type: structure
+    size: 64
+    structure: snes-rom::structures:internal-header
+    description: 64-byte SNES internal ROM header and interrupt vectors.

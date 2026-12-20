@@ -1,0 +1,28 @@
+id: flags-6
+name: iNES Flags 6
+type: bitfield
+size: 1
+description: Control flags and low mapper nibble.
+
+fields:
+  - id: mirroring
+    name: Mirroring
+    type: bit
+    bits: 0
+    description: 0 = horizontal, 1 = vertical.
+  - id: battery
+    name: Battery-Backed PRG RAM
+    type: bit
+    bits: 1
+  - id: trainer
+    name: Trainer Present
+    type: bit
+    bits: 2
+  - id: ignore-mirroring
+    name: Four-Screen VRAM
+    type: bit
+    bits: 3
+  - id: mapper-low
+    name: Mapper Low Nibble
+    type: uint4
+    bits: 4..7

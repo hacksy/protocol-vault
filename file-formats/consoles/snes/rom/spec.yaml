@@ -1,0 +1,15 @@
+format:
+  id: snes-rom
+  name: Super Nintendo ROM
+  platform: snes
+  category: rom
+
+  files:
+    - id: rom
+      extension: sfc
+      byte_order: little
+      structure: structures/rom.yaml
+    - id: rom-smc
+      extension: smc
+      byte_order: little
+      structure: structures/rom.yaml

@@ -1,0 +1,14 @@
+id: cgb-flag
+name: CGB Flag
+type: uint8
+description: Game Boy Color compatibility byte at 0x0143.
+
+values:
+  - id: 0x80
+    slug: cgb-enhanced
+    name: CGB Enhanced
+    description: Supports CGB functions and older Game Boy models.
+  - id: 0xC0
+    slug: cgb-only
+    name: CGB Only
+    description: Runs exclusively on Game Boy Color.

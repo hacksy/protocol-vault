@@ -1,0 +1,29 @@
+id: v64-rom
+name: N64 ROM (v64 Byte-Swapped)
+description: 16-bit byte-swapped (Doctor V64) Nintendo 64 ROM image.
+
+fields:
+  - id: magic
+    name: PI Magic (Byte-Swapped)
+    type: magic
+    size: 4
+    value: [0x37, 0x80, 0x40, 0x12]
+    description: Every 16-bit pair is swapped relative to z64.
+
+  - id: header
+    name: ROM Header
+    type: structure
+    size: 60
+    structure: n64-rom::structures:header
+    description: 16-bit byte-swapped header (0x04..0x3F).
+
+  - id: bootcode
+    name: CIC Bootcode
+    type: bytes
+    size: 4032
+    description: 16-bit byte-swapped bootcode (0x40..0xFFF).
+
+  - id: rom-data
+    name: ROM Data
+    type: bytes
+    description: 16-bit byte-swapped game data (0x1000..EOF).

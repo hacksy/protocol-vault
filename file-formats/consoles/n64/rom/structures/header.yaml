@@ -1,0 +1,72 @@
+id: header
+name: N64 Header Fields
+description: Canonical header layout after magic (0x04..0x3F in z64 order).
+
+fields:
+  - id: clock-rate
+    name: Clock Rate Override
+    type: uint32
+    description: CPU clock rate (0x04).
+
+  - id: entry-point
+    name: Program Counter (Entry Point)
+    type: uint32
+    description: Boot RAM entry address (0x08).
+
+  - id: release-address
+    name: Libultra Version / Release
+    type: uint32
+    description: SDK release value (0x0C).
+
+  - id: crc1
+    name: CRC1
+    type: uint32
+    description: Primary ROM checksum (0x10).
+
+  - id: crc2
+    name: CRC2
+    type: uint32
+    description: Secondary ROM checksum (0x14).
+
+  - id: reserved-1
+    name: Reserved
+    type: padding
+    size: 8
+    filler: [0x00]
+
+  - id: title
+    name: Internal Title
+    type: string
+    codec: ascii
+    length: 20
+    description: Space-padded title (0x20..0x33).
+
+  - id: reserved-2
+    name: Reserved
+    type: padding
+    size: 7
+    filler: [0x00]
+
+  - id: media-format
+    name: Media Format
+    type: char
+    size: 1
+    description: N = cart, D = 64DD disk, C = expandable, E = expansion (0x3B).
+
+  - id: cartridge-id
+    name: Cartridge ID
+    type: string
+    codec: ascii
+    length: 2
+    description: Two-character game code (0x3C..0x3D).
+
+  - id: region
+    name: Region Code
+    type: n64-rom::enums:region
+    size: 1
+    description: Destination market code (0x3E).
+
+  - id: version
+    name: ROM Version
+    type: uint8
+    description: Game revision number (0x3F).

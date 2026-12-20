@@ -1,0 +1,27 @@
+id: nes-rom
+name: NES ROM (iNES / NES 2.0)
+description: NES cartridge image with iNES 1.0 or NES 2.0 header.
+
+fields:
+  - id: header
+    name: iNES Header
+    type: structure
+    size: 16
+    structure: nes-rom::structures:ines-header
+    description: 16-byte ROM header.
+
+  - id: trainer
+    name: Trainer
+    type: bytes
+    size: 512
+    description: Optional 512-byte trainer if flags-6 bit 2 is set.
+
+  - id: prg-rom
+    name: PRG ROM
+    type: bytes
+    description: Program ROM banks (16 KiB units).
+
+  - id: chr-rom
+    name: CHR ROM
+    type: bytes
+    description: Character/tile ROM banks (8 KiB units).

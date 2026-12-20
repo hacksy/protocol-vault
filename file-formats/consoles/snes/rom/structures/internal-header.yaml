@@ -1,0 +1,69 @@
+id: internal-header
+name: SNES Internal ROM Header
+description: Internal header located at 0x7FC0 (LoROM), 0xFFC0 (HiROM), or 0x40FFC0 (ExHiROM).
+
+fields:
+  - id: title
+    name: Title
+    type: string
+    codec: ascii
+    length: 21
+    description: Space-padded game title (Shift-JIS for Japan).
+
+  - id: map-mode
+    name: Map Mode
+    type: snes-rom::enums:map-mode
+    size: 1
+    description: Memory mapping and ROM speed.
+
+  - id: chipset
+    name: Chipset
+    type: uint8
+    description: ROM, RAM, battery, and coprocessor configuration.
+
+  - id: rom-size
+    name: ROM Size
+    type: uint8
+    description: Log2 capacity in KiB (1 << rom-size KiB).
+
+  - id: ram-size
+    name: RAM Size
+    type: uint8
+    description: Log2 SRAM capacity in KiB (0 = none).
+
+  - id: country
+    name: Country / Region
+    type: uint8
+    description: Target release region code.
+
+  - id: developer-id
+    name: Developer ID
+    type: uint8
+    description: Publisher code (0x33 indicates extended header).
+
+  - id: version
+    name: Mask ROM Version
+    type: uint8
+    description: Game revision number.
+
+  - id: checksum-complement
+    name: Checksum Complement
+    type: uint16
+    description: Bitwise complement of checksum.
+
+  - id: checksum
+    name: Checksum
+    type: uint16
+    description: 16-bit byte sum of ROM.
+
+  - id: native-vectors
+    name: Native Mode Vectors
+    type: bytes
+    size: 16
+    description: 65816 native mode interrupt vectors.
+
+  - id: emulation-vectors
+    name: Emulation Mode Vectors
+    type: bytes
+    size: 16
+    description: 6502 emulation mode interrupt and reset vectors.

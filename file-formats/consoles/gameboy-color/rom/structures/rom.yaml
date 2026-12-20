@@ -1,0 +1,22 @@
+id: gameboy-color-rom
+name: Game Boy Color ROM
+description: Game Boy Color cartridge ROM image.
+
+fields:
+  - id: vectors
+    name: Restart & Interrupt Vectors
+    type: bytes
+    size: 256
+    description: RST and interrupt handler area (0x0000..0x00FF).
+
+  - id: header
+    name: Cartridge Header
+    type: structure
+    size: 80
+    structure: gameboy-color-rom::structures:header
+    description: CGB ROM header (0x0100..0x014F).
+
+  - id: rom-data
+    name: ROM Data
+    type: bytes
+    description: Program code and asset banks (0x0150..EOF).

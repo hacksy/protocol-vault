@@ -1,0 +1,27 @@
+id: map-mode
+name: SNES Map Mode
+type: uint8
+description: Cartridge memory mapping mode byte.
+
+values:
+  - id: 0x20
+    slug: lorom
+    name: LoROM (SlowROM)
+  - id: 0x21
+    slug: hirom
+    name: HiROM (SlowROM)
+  - id: 0x23
+    slug: sa1
+    name: SA-1 ROM
+  - id: 0x25
+    slug: exhirom
+    name: ExHiROM (SlowROM)
+  - id: 0x30
+    slug: lorom-fast
+    name: LoROM (FastROM)
+  - id: 0x31
+    slug: hirom-fast
+    name: HiROM (FastROM)
+  - id: 0x35
+    slug: exhirom-fast
+    name: ExHiROM (FastROM)
