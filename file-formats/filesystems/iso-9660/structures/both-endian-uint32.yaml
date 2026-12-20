@@ -1,0 +1,11 @@
+id: both-endian-uint32
+name: Both-Endian uint32
+description: 32-bit integer stored little-endian then big-endian.
+
+fields:
+  - id: le
+    name: Little-Endian
+    type: uint32
+  - id: be
+    name: Big-Endian
+    type: uint32

@@ -1,0 +1,35 @@
+id: file-flags
+name: Directory Record File Flags
+type: bitfield
+size: 1
+description: Attributes byte for an ISO 9660 directory record.
+
+fields:
+  - id: existence
+    name: Hidden
+    type: bit
+    bits: 0
+  - id: directory
+    name: Directory
+    type: bit
+    bits: 1
+  - id: associated-file
+    name: Associated File
+    type: bit
+    bits: 2
+  - id: record
+    name: Extended Attribute Format
+    type: bit
+    bits: 3
+  - id: protection
+    name: Owner/Group Permissions
+    type: bit
+    bits: 4
+  - id: reserved
+    name: Reserved
+    type: uint2
+    bits: 5..6
+  - id: multi-extent
+    name: Multi-Extent (Not Final)
+    type: bit
+    bits: 7

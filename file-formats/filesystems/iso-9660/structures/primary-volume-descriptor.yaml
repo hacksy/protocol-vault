@@ -1,0 +1,194 @@
+id: primary-volume-descriptor
+name: Primary Volume Descriptor
+description: Core ISO 9660 filesystem metadata (2048 bytes, type = 1).
+
+fields:
+  - id: type
+    name: Descriptor Type
+    type: iso-9660::enums:volume-descriptor-type
+    size: 1
+    description: Always 1 for primary volume descriptor.
+
+  - id: identifier
+    name: Identifier
+    type: magic
+    size: 5
+    value: [0x43, 0x44, 0x30, 0x30, 0x31]
+    description: ASCII "CD001" signature.
+
+  - id: version
+    name: Version
+    type: uint8
+
+  - id: unused-1
+    name: Unused
+    type: padding
+    size: 1
+    filler: [0x00]
+
+  - id: system-id
+    name: System Identifier
+    type: string
+    codec: ascii
+    length: 32
+
+  - id: volume-id
+    name: Volume Identifier
+    type: string
+    codec: ascii
+    length: 32
+
+  - id: unused-2
+    name: Unused
+    type: padding
+    size: 8
+    filler: [0x00]
+
+  - id: volume-space-size
+    name: Volume Space Size
+    type: structure
+    size: 8
+    structure: iso-9660::structures:both-endian-uint32
+    description: Total logical blocks.
+
+  - id: unused-3
+    name: Unused
+    type: padding
+    size: 32
+    filler: [0x00]
+
+  - id: volume-set-size
+    name: Volume Set Size
+    type: structure
+    size: 4
+    structure: iso-9660::structures:both-endian-uint16
+
+  - id: volume-sequence-number
+    name: Volume Sequence Number
+    type: structure
+    size: 4
+    structure: iso-9660::structures:both-endian-uint16
+
+  - id: logical-block-size
+    name: Logical Block Size
+    type: structure
+    size: 4
+    structure: iso-9660::structures:both-endian-uint16
+    description: Typically 2048 bytes.
+
+  - id: path-table-size
+    name: Path Table Size
+    type: structure
+    size: 8
+    structure: iso-9660::structures:both-endian-uint32
+
+  - id: type-l-path-table
+    name: L-Path Table Location
+    type: uint32
+    description: Little-endian sector index.
+
+  - id: optional-type-l-path-table
+    name: Optional L-Path Table Location
+    type: uint32
+
+  - id: type-m-path-table
+    name: M-Path Table Location
+    type: uint32
+    description: Big-endian sector index.
+
+  - id: optional-type-m-path-table
+    name: Optional M-Path Table Location
+    type: uint32
+
+  - id: root-directory-record
+    name: Root Directory Record
+    type: structure
+    size: 34
+    structure: iso-9660::structures:directory-record
+
+  - id: volume-set-id
+    name: Volume Set Identifier
+    type: string
+    codec: ascii
+    length: 128
+
+  - id: publisher-id
+    name: Publisher Identifier
+    type: string
+    codec: ascii
+    length: 128
+
+  - id: data-preparer-id
+    name: Data Preparer Identifier
+    type: string
+    codec: ascii
+    length: 128
+
+  - id: application-id
+    name: Application Identifier
+    type: string
+    codec: ascii
+    length: 128
+
+  - id: copyright-file-id
+    name: Copyright File Identifier
+    type: string
+    codec: ascii
+    length: 37
+
+  - id: abstract-file-id
+    name: Abstract File Identifier
+    type: string
+    codec: ascii
+    length: 37
+
+  - id: bibliographic-file-id
+    name: Bibliographic File Identifier
+    type: string
+    codec: ascii
+    length: 37
+
+  - id: creation-date
+    name: Volume Creation Date/Time
+    type: string
+    codec: ascii
+    length: 17
+
+  - id: modification-date
+    name: Volume Modification Date/Time
+    type: string
+    codec: ascii
+    length: 17
+
+  - id: expiration-date
+    name: Volume Expiration Date/Time
+    type: string
+    codec: ascii
+    length: 17
+
+  - id: effective-date
+    name: Volume Effective Date/Time
+    type: string
+    codec: ascii
+    length: 17
+
+  - id: file-structure-version
+    name: File Structure Version
+    type: uint8
+
+  - id: unused-4
+    name: Unused
+    type: padding
+    size: 1
+    filler: [0x00]
+
+  - id: application-use
+    name: Application Used
+    type: bytes
+    size: 512
+
+  - id: reserved
+    name: Reserved
+    type: padding
+    size: 653
+    filler: [0x00]

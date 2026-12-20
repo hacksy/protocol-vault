@@ -1,0 +1,28 @@
+id: volume-descriptor
+name: Volume Descriptor
+description: 2048-byte ISO 9660 volume descriptor header and payload.
+
+fields:
+  - id: type
+    name: Descriptor Type
+    type: iso-9660::enums:volume-descriptor-type
+    size: 1
+    description: Volume descriptor kind.
+
+  - id: identifier
+    name: Identifier
+    type: magic
+    size: 5
+    value: [0x43, 0x44, 0x30, 0x30, 0x31]
+    description: ASCII "CD001" signature.
+
+  - id: version
+    name: Version
+    type: uint8
+    description: Always 1 for ISO 9660.
+
+  - id: data
+    name: Descriptor Data
+    type: bytes
+    size: 2041
+    description: Descriptor-specific payload (e.g. primary-volume-descriptor for type 1).

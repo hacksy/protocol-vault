@@ -1,0 +1,35 @@
+id: path-table-entry
+name: Path Table Entry
+description: Directory index entry in an L-Path or M-Path table.
+
+fields:
+  - id: identifier-length
+    name: Directory Identifier Length
+    type: uint8
+
+  - id: extended-attribute-length
+    name: Extended Attribute Record Length
+    type: uint8
+
+  - id: extent-location
+    name: Extent Location (LBA)
+    type: uint32
+    description: Little-endian in L-Path table, big-endian in M-Path table.
+
+  - id: parent-directory-number
+    name: Parent Directory Number
+    type: uint16
+    description: 1-based index of parent directory entry.
+
+  - id: identifier
+    name: Directory Identifier
+    type: string
+    codec: ascii
+    length: identifier-length
+
+  - id: padding
+    name: Alignment Padding
+    type: padding
+    size: 1
+    filler: [0x00]
+    description: Present only when identifier-length is odd.

@@ -1,0 +1,33 @@
+id: directory-date-time
+name: Directory Date/Time
+description: 7-byte binary recording timestamp.
+
+fields:
+  - id: year
+    name: Year Offset
+    type: uint8
+    description: Years since 1900.
+  - id: month
+    name: Month
+    type: uint8
+    description: 1..12.
+  - id: day
+    name: Day
+    type: uint8
+    description: 1..31.
+  - id: hour
+    name: Hour
+    type: uint8
+    description: 0..23.
+  - id: minute
+    name: Minute
+    type: uint8
+    description: 0..59.
+  - id: second
+    name: Second
+    type: uint8
+    description: 0..59.
+  - id: gmt-offset
+    name: GMT Offset
+    type: int8
+    description: 15-minute intervals from GMT (-48..+52).

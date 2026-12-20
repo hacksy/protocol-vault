@@ -1,0 +1,10 @@
+format:
+  id: iso-9660
+  name: ISO 9660 Filesystem
+  category: filesystem
+
+  files:
+    - id: image
+      extension: iso
+      byte_order: little
+      structure: structures/filesystem.yaml

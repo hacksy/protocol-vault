@@ -1,0 +1,21 @@
+id: volume-descriptor-type
+name: Volume Descriptor Type
+type: uint8
+description: First byte identifying an ISO 9660 volume descriptor.
+
+values:
+  - id: 0x00
+    slug: boot-record
+    name: Boot Record
+  - id: 0x01
+    slug: primary
+    name: Primary Volume Descriptor
+  - id: 0x02
+    slug: supplementary
+    name: Supplementary Volume Descriptor
+  - id: 0x03
+    slug: volume-partition
+    name: Volume Partition Descriptor
+  - id: 0xFF
+    slug: terminator
+    name: Volume Descriptor Set Terminator

@@ -1,0 +1,39 @@
+id: iso-9660-filesystem
+name: ISO 9660 Filesystem
+description: ECMA-119 optical disc filesystem (2048-byte logical sectors).
+
+fields:
+  - id: system-area
+    name: System Area
+    type: bytes
+    size: 32768
+    description: First 16 sectors (0x0000..0x7FFF), zeroed or boot code.
+
+  - id: volume-descriptors
+    name: Volume Descriptors
+    type: array
+    structure: iso-9660::structures:volume-descriptor
+    description: Sequential 2048-byte descriptors from sector 16 until type 0xFF.
+
+  - id: l-path-table
+    name: L-Path Table
+    type: array
+    structure: iso-9660::structures:path-table-entry
+    description: Little-endian directory hierarchy table located by PVD.
+
+  - id: m-path-table
+    name: M-Path Table
+    type: array
+    structure: iso-9660::structures:path-table-entry
+    description: Big-endian directory hierarchy table located by PVD.
+
+  - id: directory-records
+    name: Directory Records
+    type: array
+    structure: iso-9660::structures:directory-record
+    description: Sector-aligned directory entries referencing files and subdirectories.
+
+  - id: file-extents
+    name: File Extents
+    type: bytes
+    description: Raw file payload data addressed by directory record extent LBAs.

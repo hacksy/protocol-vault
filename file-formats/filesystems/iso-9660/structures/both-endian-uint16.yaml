@@ -1,0 +1,11 @@
+id: both-endian-uint16
+name: Both-Endian uint16
+description: 16-bit integer stored little-endian then big-endian.
+
+fields:
+  - id: le
+    name: Little-Endian
+    type: uint16
+  - id: be
+    name: Big-Endian
+    type: uint16

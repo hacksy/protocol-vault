@@ -1,0 +1,77 @@
+id: directory-record
+name: Directory Record
+description: Variable-length entry describing a file or directory.
+
+fields:
+  - id: length
+    name: Record Length
+    type: uint8
+    description: Total byte length of this record (0 = padding to next sector).
+
+  - id: extended-attribute-length
+    name: Extended Attribute Record Length
+    type: uint8
+
+  - id: extent-location
+    name: Extent Location (LBA)
+    type: structure
+    size: 8
+    structure: iso-9660::structures:both-endian-uint32
+    description: Starting logical sector index.
+
+  - id: data-length
+    name: Data Length
+    type: structure
+    size: 8
+    structure: iso-9660::structures:both-endian-uint32
+    description: File or directory byte size.
+
+  - id: recording-date-time
+    name: Recording Date/Time
+    type: structure
+    size: 7
+    structure: iso-9660::structures:directory-date-time
+
+  - id: file-flags
+    name: File Flags
+    type: bitfield
+    structure: iso-9660::structures:file-flags
+
+  - id: file-unit-size
+    name: File Unit Size
+    type: uint8
+    description: Non-zero only for interleaved mode.
+
+  - id: interleave-gap-size
+    name: Interleave Gap Size
+    type: uint8
+    description: Non-zero only for interleaved mode.
+
+  - id: volume-sequence-number
+    name: Volume Sequence Number
+    type: structure
+    size: 4
+    structure: iso-9660::structures:both-endian-uint16
+
+  - id: identifier-length
+    name: File Identifier Length
+    type: uint8
+
+  - id: identifier
+    name: File Identifier
+    type: string
+    codec: ascii
+    length: identifier-length
+    description: 0x00 = current dir (.), 0x01 = parent dir (..).
+
+  - id: padding
+    name: Alignment Padding
+    type: padding
+    size: 1
+    filler: [0x00]
+    description: Present only when identifier-length is even.
+
+  - id: system-use
+    name: System Use Area
+    type: bytes
+    description: Optional Rock Ridge / extension bytes filling remaining record length.
