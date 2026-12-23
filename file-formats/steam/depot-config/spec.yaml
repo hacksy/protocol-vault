@@ -1,0 +1,10 @@
+format:
+  id: steam-depot-config
+  name: Steam Depot Configuration
+  platform: pc
+  category: configuration
+
+  files:
+    - id: config
+      extension: lua
+      media_type: text/x-lua
