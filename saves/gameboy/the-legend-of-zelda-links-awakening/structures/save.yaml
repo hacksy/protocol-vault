@@ -1,6 +1,6 @@
 id: legend-of-zelda-links-awakening-save-file
-name: The Legend of Zelda: Link's Awakening Save File
-description: Save file for The Legend of Zelda: Link's Awakening (Game Boy version).
+name: "The Legend of Zelda: Link's Awakening Save File"
+description: "Save file for The Legend of Zelda: Link's Awakening (Game Boy version)."
 
 fields:
   - id: header-padding
@@ -13,7 +13,7 @@ fields:
     name: Save Slots
     type: array
     count: 3
-    structure: legend-of-zelda-links-awakening::structures:slot
+    structure: the-legend-of-zelda-links-awakening::structures:slot
 
   - id: footer-padding
     name: Padding

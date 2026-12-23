@@ -1,18 +1,15 @@
 format:
-  id: metal-slug-1st-mission
-  name: "Metal Slug: 1st Mission"
+  id: snk-gals-fighters
+  name: "SNK Gals' Fighters"
   platform: ngpc
   category: game-save
 
   metadata:
-    developer: Ukiyotei
+    developer: Yumekobo
     publisher: SNK
-    franchises: Metal Slug
 
   files:
-      - id: save
-        extension: flash
-        byte_order: little
-        structure: structures/save.yaml
-
- 
+    - id: save
+      extension: flash
+      byte_order: little
+      structure: structures/save.yaml

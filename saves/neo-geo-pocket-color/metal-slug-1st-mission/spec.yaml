@@ -1,17 +1,16 @@
-id: metal-slug-1st-mission
-name: "Metal Slug: 1st Mission"
-platform: ngpc
-category: game-save
+format:
+  id: metal-slug-1st-mission
+  name: "Metal Slug: 1st Mission"
+  platform: ngpc
+  category: game-save
 
-metadata:
-  developer: Ukiyotei
-  publisher: SNK
-  franchises: Metal Slug
+  metadata:
+    developer: Ukiyotei
+    publisher: SNK
+    franchises: Metal Slug
 
-files:
+  files:
     - id: save
       extension: flash
       byte_order: little
       structure: structures/save.yaml
-
- 

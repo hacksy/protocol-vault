@@ -1,20 +1,21 @@
-id: dragon-warrior-monster-gbc
-name: Dragon Warrior Monster
-platform: gbc
-category: game-save
+format:
+  id: dragon-warrior-monster-gbc
+  name: Dragon Warrior Monster
+  platform: gbc
+  category: game-save
 
-metadata:
-  developer: Capcom
-  publisher: Capcom
-  region: US
+  metadata:
+    developer: Enix
+    publisher: Enix
+    region: US
 
-files:
+  files:
     - id: save
       extension: sav
       byte_order: little
       structure: structures/save.yaml
 
-resources:
-  - maps/
-  - screenshots/
-  - diagrams/
+  resources:
+    - maps/
+    - screenshots/
+    - diagrams/

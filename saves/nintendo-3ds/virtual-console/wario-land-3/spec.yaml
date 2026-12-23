@@ -1,10 +1,13 @@
-id: wario-land-3
-name: Wario Land 3 (Virtual Console) Save
+format:
+  id: wario-land-3
+  name: Wario Land 3 (Virtual Console) Save
+  platform: 3ds
+  category: game-save
 
-files:
+  files:
     - id: save
       byte_order: little
       location: /title/00040000/0008af00/data/00000001
       name: sav.dat
       extension: dat
-      entrypoint: structures/save.yaml
+      structure: structures/save.yaml

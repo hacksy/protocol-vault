@@ -1,12 +1,6 @@
 id: items
-name: Link's Awakening Items
+name: "Pokémon Trading Card Game Items"
 type: uint8
-description: Items in Link's Awakening.
+description: Item identifiers in Pokémon Trading Card Game (GBC).
 
-values:
-  - id: 0x00
-    name: Empty
-  - id: 0x01
-    name: Occupied
-  - id: 0x02
-    name: In Party / Active
+values: []

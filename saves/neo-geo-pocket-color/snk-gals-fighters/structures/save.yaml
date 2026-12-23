@@ -6,7 +6,7 @@ fields:
   - include: file-formats::containers::neo-geo-pocket-flash-memory::spec
     replace:
       payload:
-        - include: saves::neo-geo-pocket::structures::save-block
+        - include: file-formats::containers::neo-geo-pocket-flash-memory::structures:block
           replace:
             payload:
               - id: records
@@ -14,4 +14,4 @@ fields:
                 type: array
                 count:
                   field: header-num-blocks
-                structure: saves::neo-geo-pocket-color::snk-gals-fighters::structures::record
+                structure: saves::neo-geo-pocket-color::snk-gals-fighters::structures:record

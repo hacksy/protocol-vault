@@ -20,7 +20,7 @@ fields:
     name: Banner Flags
     type: bitmask
     size: 4
-    structure: wii-banner-bin::structures:flags
+    structure: wii-banner-bin::enums:flags
     description: Copy protection and animation playback settings.
 
   - id: icon-speed
